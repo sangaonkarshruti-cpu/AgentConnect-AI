@@ -1,0 +1,10 @@
+test_api (test_engine.Tests.test_api) ... ok
+test_automatic_engagement (test_engine.Tests.test_automatic_engagement) ... ok
+test_registration (test_engine.Tests.test_registration) ... ok
+test_routing_and_analytics (test_engine.Tests.test_routing_and_analytics) ... ok
+test_safety (test_engine.Tests.test_safety) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 0.110s
+
+OK
